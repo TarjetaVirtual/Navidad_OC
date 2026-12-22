@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="theme-color" content="#c9343b">
     <meta property="og:title" content="Feliz Navidad · Anabel Reyes">
-    <meta property="og:description" content="Una tarjeta de Navidad de Anabel Reyes para Luis y Juan Ordoñez Celi.">
+    <meta property="og:description" content="Una tarjeta de Navidad de Anabel Reyes para Luis y Juan Ordóñez Celi.">
     <meta property="og:image" content="sobre.jpeg">
     <title>Feliz Navidad · Anabel Reyes</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1117,6 +1117,8 @@
         .lb-x { position: absolute; top: calc(12px + env(safe-area-inset-top)); right: 14px; width: 48px; height: 48px; border-radius: 50%; border: 2px solid #e8c76a; background: #a8232a; color: #fff; font-size: 1.4rem; line-height: 1; cursor: pointer; z-index: 2; box-shadow: 0 3px 8px rgba(0,0,0,.5) }
         .lb-img { height: 74vh }
         .lb-nom { font: 2.2rem/1.4 var(--script); color: #f8e8b2 }
+        /* ===== APELLIDO: fuente del teléfono para que la Ñ y la Ó se vean bien en iPhone ===== */
+        .apellido, .fam .ape { font-family: Georgia, 'Times New Roman', serif; line-height: 1.6 }
     </style>
 </head>
 
@@ -1368,7 +1370,7 @@
         <section class="portada">
             <p class="xv rev" data-t="xv">Con mucho cariño para</p>
             <h1 class="nombres rev"><span class="n">Luis</span><span class="amp">&amp;</span><span class="n">Juan</span></h1>
-            <p class="apellido rev">Ordoñez Celi</p>
+            <p class="apellido rev">Ordóñez Celi</p>
             <p class="lab rev" data-t="lab">LABORATORIO DENTAL · LOJA</p>
             <div class="orn rev"></div>
             <div class="adornos grande rev" aria-hidden="true">
@@ -1578,7 +1580,7 @@
             <p class="fin-t script" data-t="fin_t">Feliz Navidad y próspero Año Nuevo</p>
             <p class="fin-p" data-t="fin_p">Les deseo una Navidad llena de paz y un Año Nuevo lleno de prosperidad, salud y bendiciones.</p>
             <div class="orn"></div>
-            <p class="fam" data-t="fam"><span>Laboratorio Dental</span> · <span>Ordoñez Celi</span> · <span>Loja</span></p>
+            <p class="fam" data-t="fam"><span>Laboratorio Dental</span> · <span class="ape">Ordóñez Celi</span> · <span>Loja</span></p>
             <div class="sello-cera est"><svg class="gs" width="40" height="52" viewBox="0 0 60 80" aria-hidden="true"><use href="#i-arbolsello" /></svg></div>
             <p class="gracias" data-t="firma">Con cariño y gratitud<b>Anabel Reyes</b></p>
         </section>
@@ -1624,7 +1626,7 @@
                 gr4: 'Que Dios bendiga sus familias y haga crecer el Laboratorio. ¡Felices fiestas, jefes!',
                 fin_t: 'Feliz Navidad y próspero Año Nuevo',
                 fin_p: 'Les deseo una Navidad llena de paz y un Año Nuevo lleno de prosperidad, salud y bendiciones.',
-                fam: '<span>Laboratorio Dental</span> · <span>Ordoñez Celi</span> · <span>Loja</span>',
+                fam: '<span>Laboratorio Dental</span> · <span class="ape">Ordóñez Celi</span> · <span>Loja</span>',
                 pol1: 'Con mucho amor', pol2: 'Feliz Navidad', pol3: 'Bendiciones',
                 belen_t: 'Ha nacido Jesús',
                 vill_t: 'Villancicos Navideños Ecuatorianos', vill_s: 'Nuestra playlist de Navidad', vill_n: 'Toca una canción para escucharla', vill_b: 'Abrir playlist',
@@ -1652,7 +1654,7 @@
                 gr4: 'May God bless your families and make the Laboratory grow. Happy holidays!',
                 fin_t: 'Merry Christmas and a prosperous New Year',
                 fin_p: 'I wish you a Christmas full of peace and a New Year full of prosperity, health and blessings.',
-                fam: '<span>Dental Laboratory</span> · <span>Ordoñez Celi</span> · <span>Loja</span>',
+                fam: '<span>Dental Laboratory</span> · <span class="ape">Ordóñez Celi</span> · <span>Loja</span>',
                 pol1: 'With much love', pol2: 'Merry Christmas', pol3: 'Blessings',
                 belen_t: 'Jesus is born',
                 vill_t: 'Christmas carols', vill_s: 'Our Christmas playlist', vill_n: 'Tap a song to listen', vill_b: 'Open playlist',
