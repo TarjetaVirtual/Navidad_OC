@@ -1505,7 +1505,7 @@
 
         <section class="polas rev">
             <figure class="pola" style="--g:-4deg">
-                <div class="marco"><img src="5.jpeg" alt="Foto 1" loading="lazy" decoding="async" onerror="this.parentNode.parentNode.classList.add('sin')"></div>
+                <div class="marco"><img src="5.png" alt="Foto 1" loading="lazy" decoding="async" onerror="this.parentNode.parentNode.classList.add('sin')"></div>
                 <figcaption data-t="pol1">Con mucho amor</figcaption>
             </figure>
             <figure class="pola" style="--g:3deg">
@@ -1824,7 +1824,7 @@
 
         /* Galería (5 fotos) */
         (function () {
-            var fotos = ['8.jpeg', '10.jpeg', '17.png', '13.jpeg', '14.jpeg'];
+            var fotos = ['8.jpeg', '10.jpeg', '17.png', '13.jpeg', '14.png'];
             carrusel(fotos.map(function (f) { return { f: f } }), $('cover'), $('dots'), $('gPrev'), $('gNext'));
             fotos.forEach(function (f) {
                 var m = document.createElement('div'); m.className = 'mini foto'; m.dataset.foto = f; m.innerHTML = '<span></span>';
