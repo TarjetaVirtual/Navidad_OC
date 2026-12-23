@@ -1119,6 +1119,49 @@
         .lb-nom { font: 2.2rem/1.4 var(--script); color: #f8e8b2 }
         /* ===== APELLIDO: fuente del teléfono para que la Ñ y la Ó se vean bien en iPhone ===== */
         .apellido, .fam .ape { font-family: Georgia, 'Times New Roman', serif; line-height: 1.6 }
+
+        /* ===== LETRA MÁS GRANDE ===== */
+        html { font-size: 19px }
+        .portada .xv, .lab, .arco .mes, .arco .lema, .player h4, .gracias, .cita small { font-size: .88rem }
+        .reloj div small { font-size: .56rem; letter-spacing: .06em }
+        .fecha-grande span { font-size: .76rem; letter-spacing: .06em; padding: 4px 6px }
+        .fecha-grande>* { margin: 0 4px }
+        @media (max-width:340px) {
+            .fecha-grande .num { font-size: 3.6rem }
+            .fecha-grande span { font-size: .56rem !important; padding: 3px 3px !important }
+        }
+        @media (max-width:400px) {
+            section.equipo, section.portada, section.cuenta { padding-left: 24px; padding-right: 24px }
+            .arco { margin-left: 16px; margin-right: 16px; padding-left: 12px; padding-right: 12px }
+            .fecha-grande span { font-size: .68rem; letter-spacing: .02em }
+            .reloj { padding: 10px 8px }
+        }
+        @media (min-width:900px) { html { font-size: 21px } }
+        /* iPhone con iOS antiguo (sin aspect-ratio) */
+        @supports not (aspect-ratio: 4/5) {
+            .eq .marco { height: 48vw; max-height: 240px }
+            .pola.sin .marco { height: 80vw; max-height: 380px }
+        }
+        /* ===== COLORES DE LETRA MÁS INTENSOS ===== */
+        :root { --rojo: #d0000f; --verde: #00702f; --tinta: #17140c }
+        /* Títulos sobre fondo claro: rojo vivo, sin degradado */
+        .script, .evento h3, .nacimiento h3, .vill h3, .equipo h3, .fin-t, .gracias b, .portada .feliz, .nombres .n:first-child {
+            background: none !important; color: #e00012 !important; -webkit-text-fill-color: #e00012 !important
+        }
+        .nombres .n:last-child { background: none !important; color: #008a36 !important; -webkit-text-fill-color: #008a36 !important }
+        .nombres .amp { color: #c98a00; -webkit-text-fill-color: #c98a00 }
+        .apellido, .fam span:nth-child(even) { color: #00702f }
+        .fam span:nth-child(odd) { color: #d0000f }
+        .cita, .bendicion, .nacimiento p, .evento p.msg, .frases li, .vill .sub, .vill .nota, .eq-sub, .fin-p, .tema .tt, .gracias, .player h4 { color: #17140c }
+        .pola figcaption, .eq b { color: #c4000e }
+        /* Sobre fondos rojos y verdes: amarillo y blanco brillantes */
+        .arco .mes, .arco h2, .cuenta .script, .gratitud .script, .gal-sec .script {
+            background: none !important; color: #ffe600 !important; -webkit-text-fill-color: #ffe600 !important;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, .45)
+        }
+        .arco .lema, .reloj div small, .reloj .s, .gratitud .frases li b { color: #ffe600 }
+        .fecha-grande span, .reloj div, .cuenta p, .gratitud .frases li, .gal-txt { color: #fff }
+        .fecha-grande .num { background: none; color: #ffe600; -webkit-text-fill-color: #ffe600 }
     </style>
 </head>
 
